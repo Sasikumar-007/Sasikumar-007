@@ -36,7 +36,7 @@
 
   <!-- Typing Animation -->
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&height=70&lines=Pre-Final+Year+CSE+Student;Agentic+AI+%2F+Full-Stack+Developer;Founder+%40+SkyVL+Future+Soft;Building+AI-powered+solutions+%F0%9F%9A%80"
+    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&height=70&lines=Pre-Final+Year+CSE+Student;Agentic+AI+%2F+Full-Stack+Developer;Building+AI-powered+solutions+%F0%9F%9A%80"
     alt="Typing SVG"
   />
 </div>
@@ -55,9 +55,6 @@
 
 **🎓 Who I Am**
 Pre-final year CSE student building agentic AI systems and full-stack products that solve real-world problems.
-
-**🏢 Founder**
-[SkyVL Future Soft](#) — a web development agency based in Chennai.
 
 **🧭 Right Now**
 Agentic AI systems, hackathon builds, and a structured 90-day DSA grind.
